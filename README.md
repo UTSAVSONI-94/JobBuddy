@@ -1,6 +1,6 @@
 # JobBuddy — AI Job Chat Assistant
 
-JobBuddy is an agentic, AI-powered conversational career assistant built for the Hidani Tech Software Development Engineer (SDE) Intern assessment. It parses candidate resumes in PDF or DOCX format, extracts structured credentials, matches them against a real dataset of 1,947 job listings with personalized match explanations, refines job search criteria through natural conversation, and executes one-click job applications with strict duplicate prevention.
+JobBuddy is an agentic, AI-powered conversational career assistant . It parses candidate resumes in PDF or DOCX format, extracts structured credentials, matches them against a real dataset of 1,947 job listings with personalized match explanations, refines job search criteria through natural conversation, and executes one-click job applications with strict duplicate prevention.
 
 ---
 
